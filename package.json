@@ -1,0 +1,11 @@
+{
+  "name": "twilio-voice-ai-triage",
+  "version": "1.0.0",
+  "description": "Twilio Voice AI Hackathon: Real-time ConversationRelay voice triage agent with Gemini/OpenAI/Anthropic support",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/voice.test.mjs"
+  },
+  "license": "MIT"
+}
